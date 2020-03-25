@@ -212,3 +212,11 @@ IoT EdgeHub Dev Tool. Below are the prerequisites to build and run the sample on
    option in the VS Code debug menu (or you can hit F5). Running in debug mode will have the same effect, for the 
    purpose of this demo, as running in the simulator.  As in the other methods to run the sample, the website to 
    see the results is http://localhost:8080.
+
+
+
+
+
+
+
+####  For Self Signed Certicates use the docker image here --> [here](https://docs.microsoft.com/en-us/azure/iot-edge/tutorial-machine-learning-edge-05-configure-edge-device)
